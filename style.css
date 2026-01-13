@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.work-sans-font {
+  font-family: 'Work Sans', sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+boyd {
+  max-width: 1920px;
+  height: 100vh;
+}
+
+header {
+  background-color: rgba(255, 144, 14, 0.1);
+  height: 1322px;
+}
+.nav-ber {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 50px;
+  width: 1440px;
+  margin: 0 auto;
+}
+
+.nav-ber h3 {
+  font-size: 2.1rem;
+  font-weight: bold;
+  color: rgba(19, 19, 19, 1);
+}
+
+.nav-ber ul li {
+  font-size: 1.1rem;
+  color: rgba(66, 66, 66, 1);
+  list-style: none;
+}
+
+.nav-ber ul {
+  display: flex;
+  width: 477px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#hero-section {
+  width: 1440px;
+  margin: 0 auto;
+  text-align: center;
+  padding-top: 102px;
+}
+
+.hero-container {
+  width: 862px;
+  height: 225px;
+  text-align: center;
+  margin: 0 auto;
+}
+
+.hero-container h2 {
+  font-size: 4.2rem;
+  font-weight: 700;
+  color: rgba(19, 19, 19, 1);
+}
+
+.hero-container p {
+  font-size: 1.1rem;
+  color: rgba(66, 66, 66, 1);
+  padding-top: 20px;
+  padding-bottom: 32px;
+}
+
+.common-btn {
+  height: 50px;
+  width: 170px;
+  font-size: 1.1rem;
+  color: rgba(66, 66, 66, 1);
+  background-color: rgba(255, 144, 14, 1);
+  border-radius: 6px;
+  border: none;
+}
+
+.hero-img {
+  margin-top: 135px;
+}
+
+#team-descation {
+  display: flex;
+  padding: 75px 0px 75px 301px;
+  /* margin: 0 auto; */
+  
+}
+
+.team-leders-image img {
+  height: 342px;
+  width: 342px;
+  padding: 10px;
+}
+
+.quick-list {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-right: 250px;
+  gap: 25px;
+}
+
+.first-1 {
+  color: rgba(114, 114, 114, 1);
+  font-weight: 400;
+  font-size: 2.8rem;
+}
+
+.quick-list .first-2 {
+  color: black;
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+
+.quick-list .first-3 {
+  color: rgba(255, 144, 14, 1);
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+
+.quick-list p {
+  font-size: 16px;
+  font-weight: 400;
+  color: rgba(114, 114, 114, 1);
+  height: 78px;
+  width: 570px;
+  line-height: 27px;
+}
+
+.features-section {
+  margin-left: 240px;
+    margin-right: 240px;
+}
+
+.features-heading {
+  height: 170px;
+  width: 586px;
+}
+
+.features-box-card {
+  height: 170px;
+  width: 586px;
+  border: 1px solid black;
+}
